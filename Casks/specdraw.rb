@@ -1,11 +1,11 @@
 cask "specdraw" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.14.0"
-  sha256 arm:   "dabc03633cee50b94826b6c0f78c622e988584e42310a3cb8e0ebad73c38bda0",
-         intel: "a62483d4bab9d2005cf718260e03383803dd5f3e2f0a8425cdd8f4564a80ba1b"
+  version "1.0.0"
+  sha256 arm:   "4bbb9bfd347429582bf47a278e433e22e24e22619a53f85e7747abb0c55a3fa5",
+         intel: "b20c4be9a0ff6b977e9a0deae2e6b8e0f3e257483ecdaaace9870873c0096dcc"
 
-  url "https://dl.specdraw.dev/releases/v0.14.0/SpecDraw-#{arch}-apple-darwin.dmg"
+  url "https://dl.specdraw.dev/releases/v1.0.0/SpecDraw-#{arch}-apple-darwin.dmg"
   name "SpecDraw"
   desc "Native Dioxus 0.7 desktop studio for SpecDraw declarative engineering diagrams"
   homepage "https://specdraw.dev"
