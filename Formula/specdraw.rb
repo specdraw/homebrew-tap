@@ -1,28 +1,28 @@
 class Specdraw < Formula
   desc "AI-native declarative engineering diagram engine (Pure-Rust CLI & stdio MCP server)"
   homepage "https://specdraw.dev"
-  version "0.13.1"
+  version "0.14.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://dl.specdraw.dev/releases/v0.13.1/specdraw-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "08ce35b7a434a34f2b018ac96da4ebb1fa31639fbe2f471fa0055c66e5904cf8"
+      url "https://dl.specdraw.dev/releases/v0.14.0/specdraw-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "f57bf6a5bca46996694f9369dd124e23a6cc06089e3ea1fdb14226b9bccc6dab"
     end
     on_intel do
-      url "https://dl.specdraw.dev/releases/v0.13.1/specdraw-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "696828b752aee5877eb983784eac9b79395a167e2664efbb5114eb32d35dd622"
+      url "https://dl.specdraw.dev/releases/v0.14.0/specdraw-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "39273b7be9092621306286e5c2ea706b6ab6623e7d86e8ffeedde9c1cec36f4c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dl.specdraw.dev/releases/v0.13.1/specdraw-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7575deac2c261a6b2932b7f2858c575189feeafab5f89421b2fe2b68aae839b8"
+      url "https://dl.specdraw.dev/releases/v0.14.0/specdraw-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a99401840936f6cb47de680b7967c645b78ae3e0fec663d99de540acca1e0879"
     end
     on_intel do
-      url "https://dl.specdraw.dev/releases/v0.13.1/specdraw-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e62ebbc6d47266a02f63f8f8cc97d2e69b876d653bae09741d4f83e9713ce61b"
+      url "https://dl.specdraw.dev/releases/v0.14.0/specdraw-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "33fdf0c4b81bd598622d794665fdffa62db322ae1558ad3001b463a049f7825e"
     end
   end
 
